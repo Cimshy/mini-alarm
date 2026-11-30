@@ -1,0 +1,10 @@
+# 运行期数据（闹钟、设置、缓存、自定义背景）不入库
+数据/
+*.log
+probe.txt
+shot.png
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
