@@ -4,6 +4,17 @@
 
 ![截图](assets/screenshot.png)
 
+## 下载
+
+不想看代码，直接去 **[Releases](https://github.com/Cimshy/mini-alarm/releases/latest)** 下载现成的：
+
+| 文件 | 是什么 | 怎么用 |
+| --- | --- | --- |
+| `mini-alarm-windows-x64-v1.0.0.zip` | 桌面版完整包（exe + 界面 + 依赖 DLL + 源码） | 解压到任意可写目录，双击 `极简闹钟.exe` |
+| `minimal-alarm.html` | 单文件网页版，零依赖 | 双击用 Chrome / Edge 打开 |
+
+桌面版要求 Win10 1903+ 或 Win11（64 位），需 .NET Framework 4.8 与 WebView2 Runtime（系统通常自带）；**别放在 `C:\Program Files`**，那里没写入权限，程序会把数据转存到 `%LOCALAPPDATA%`。
+
 ## 功能
 
 - **多个闹钟**，24 小时制，可编辑「到点要做的事」
